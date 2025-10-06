@@ -1,7 +1,8 @@
 # Prerequisites
-#
+######
+dis is a new release
 - JDK 21
-- Maven 3 
+.8- Maven 3 
 - MySQL 8
 
 # Technologies 
